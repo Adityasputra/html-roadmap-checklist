@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #000000;
+  --dark-gray: #1a1a1a;
+  --medium-gray: #2d2d2d;
+  --light-gray: #666666;
+  --white: #ffffff;
+  --off-white: #f5f5f5;
+  --border-color: #e0e0e0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: var(--white);
+  min-height: 100vh;
+  padding: 40px 20px;
+  line-height: 1.6;
+  color: var(--black);
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--white);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 2px solid var(--black);
+}
+
+h1 {
+  color: var(--black);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--light-gray);
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.progress-container {
+  margin: 30px 0;
+  padding: 25px;
+  background: var(--off-white);
+  border: 1px solid var(--border-color);
+}
+
+.progress-info {
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 15px;
+  color: var(--black);
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: var(--border-color);
+  overflow: hidden;
+  position: relative;
+  margin-top: 15px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--black);
+  width: 0%;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 20px;
+  background: var(--black);
+  color: var(--white);
+  border: 2px solid var(--black);
+  transition: all 0.2s ease;
+}
+
+.stat-item:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  display: block;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+h2 {
+  color: var(--black);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section {
+  background: var(--white);
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 2px solid var(--black);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--black);
+  transition: width 0.2s ease;
+  z-index: 0;
+}
+
+.section:hover::before {
+  width: 4px;
+}
+
+.section:hover {
+  transform: translateX(4px);
+}
+
+.section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.checklist-item:last-child {
+  border-bottom: none;
+}
+
+.checklist-item:hover {
+  padding-left: 8px;
+  background: var(--off-white);
+}
+
+.checklist-item.completed {
+  opacity: 0.5;
+}
+
+.checklist-item.completed label {
+  text-decoration: line-through;
+  color: var(--light-gray);
+}
+
+.checklist-item.completed .item-description {
+  text-decoration: line-through;
+}
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  margin-right: 15px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: var(--black);
+  flex-shrink: 0;
+  border: 2px solid var(--black);
+}
+
+.item-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--black);
+}
+
+.item-description {
+  font-size: 0.8rem;
+  color: var(--light-gray);
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.project {
+  background: var(--off-white);
+  border-left: 4px solid var(--black);
+  padding-left: 15px;
+  margin-left: 20px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 16px 28px;
+  border: 2px solid var(--black);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: "Inter", sans-serif;
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  color: var(--black);
+}
+
+button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--black);
+  transition: left 0.2s ease;
+  z-index: 0;
+}
+
+button:hover::before {
+  left: 0;
+}
+
+button:hover {
+  color: var(--white);
+}
+
+button span {
+  position: relative;
+  z-index: 1;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+footer {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 2px solid var(--black);
+  color: var(--light-gray);
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 15px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  button {
+    padding: 14px 20px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --white: #000000;
+    --black: #ffffff;
+    --off-white: #1a1a1a;
+    --border-color: #333333;
+    --light-gray: #999999;
+  }
+
+  body {
+    background: #000000;
+  }
+
+  .checklist-item:hover {
+    background: #1a1a1a;
+  }
+}
