@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HTML Roadmap Checklist - Track your progress from beginner to expert"
+    />
+    <meta name="theme-color" content="#000000" />
+    <title>HTML Roadmap Checklist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>HTML Roadmap Checklist</h1>
+
+        <div class="progress-container">
+          <div class="progress-info">Progress Keseluruhan</div>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <div class="stats">
+            <div class="stat-item">
+              <span class="stat-number" id="completedCount">0</span>
+              <span class="stat-label">Selesai</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" id="totalCount">0</span>
+              <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" id="percentComplete">0%</span>
+              <span class="stat-label">Persentase</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button onclick="saveProgress()" title="Simpan progress ke browser">
+            <span>Simpan Progress</span>
+          </button>
+          <button
+            onclick="exportProgress()"
+            title="Export progress sebagai file JSON"
+          >
+            <span>Export Progress</span>
+          </button>
+          <button onclick="resetProgress()" title="Reset semua checklist">
+            <span>Reset Semua</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="section" data-level="1">
+        <h2>Level 1 – Dasar HTML</h2>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-1-1"
+            aria-label="Pahami apa itu HTML"
+          />
+          <div class="item-content">
+            <label for="item-1-1">Pahami apa itu HTML</label>
+            <span class="item-description"
+              >HyperText Markup Language - bahasa markup untuk membuat struktur
+              halaman web</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-1-2"
+            aria-label="Struktur dasar HTML"
+          />
+          <div class="item-content">
+            <label for="item-1-2">Struktur dasar HTML</label>
+            <span class="item-description"
+              >Pelajari DOCTYPE, html, head, body, dan struktur dokumen HTML
+              yang benar</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-1-3" aria-label="Tag teks dasar" />
+          <div class="item-content">
+            <label for="item-1-3">Tag teks dasar</label>
+            <span class="item-description"
+              >Pahami tag p, h1-h6, br, hr untuk formatting teks dasar</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-1-4"
+            aria-label="Tag formatting (bold, italic, dll.)"
+          />
+          <div class="item-content">
+            <label for="item-1-4">Tag formatting (bold, italic, dll.)</label>
+            <span class="item-description"
+              >Gunakan strong, em, b, i, u, mark, small, del untuk format
+              teks</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-1-5"
+            aria-label="Bedakan div dan span"
+          />
+          <div class="item-content">
+            <label for="item-1-5">Bedakan &lt;div&gt; dan &lt;span&gt;</label>
+            <span class="item-description"
+              >Div untuk block-level container, span untuk inline
+              container</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-1-6" aria-label="Buat hyperlink" />
+          <div class="item-content">
+            <label for="item-1-6">Buat hyperlink (&lt;a&gt;)</label>
+            <span class="item-description"
+              >Buat link dengan tag anchor, pahami atribut href, target, dan
+              rel</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-1-7" aria-label="Sisipkan gambar" />
+          <div class="item-content">
+            <label for="item-1-7">Sisipkan gambar (&lt;img&gt;)</label>
+            <span class="item-description"
+              >Tampilkan gambar dengan tag img, src, alt, width, dan
+              height</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-1-8" aria-label="Buat list" />
+          <div class="item-content">
+            <label for="item-1-8">Buat list (ul/ol/li)</label>
+            <span class="item-description"
+              >Buat ordered list (ol) dan unordered list (ul) dengan item list
+              (li)</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-1-9"
+            aria-label="Buat tabel sederhana"
+          />
+          <div class="item-content">
+            <label for="item-1-9">Buat tabel sederhana</label>
+            <span class="item-description"
+              >Gunakan table, tr, td, th untuk membuat tabel data</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-1-10" aria-label="Form dasar" />
+          <div class="item-content">
+            <label for="item-1-10">Form dasar (input, button)</label>
+            <span class="item-description"
+              >Buat form dengan input text, password, email, dan button
+              submit</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="section" data-level="2">
+        <h2>Level 2 – HTML Menengah</h2>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-2-1"
+            aria-label="Tag semantik HTML5"
+          />
+          <div class="item-content">
+            <label for="item-2-1">Tag semantik HTML5</label>
+            <span class="item-description"
+              >Gunakan header, nav, main, article, section, aside, footer untuk
+              struktur yang lebih bermakna</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-2-2"
+            aria-label="Multimedia (audio/video)"
+          />
+          <div class="item-content">
+            <label for="item-2-2">Multimedia (audio/video)</label>
+            <span class="item-description"
+              >Embed audio dan video dengan tag audio, video, source, dan
+              controls</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-3" aria-label="Form lanjutan" />
+          <div class="item-content">
+            <label for="item-2-3">Form lanjutan</label>
+            <span class="item-description"
+              >Pahami select, textarea, fieldset, legend, dan label untuk form
+              kompleks</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-4" aria-label="Input type baru" />
+          <div class="item-content">
+            <label for="item-2-4">Input type baru</label>
+            <span class="item-description"
+              >Gunakan input type: date, time, number, range, color, file,
+              search</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-5" aria-label="Validasi HTML5" />
+          <div class="item-content">
+            <label for="item-2-5">Validasi HTML5</label>
+            <span class="item-description"
+              >Atribut required, pattern, min, max, minlength, maxlength untuk
+              validasi form</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-6" aria-label="Atribut global" />
+          <div class="item-content">
+            <label for="item-2-6">Atribut global</label>
+            <span class="item-description"
+              >Pahami id, class, style, title, data-*, hidden, tabindex</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-7" aria-label="Komentar HTML" />
+          <div class="item-content">
+            <label for="item-2-7">Komentar HTML</label>
+            <span class="item-description"
+              >Gunakan &lt;!-- komentar --&gt; untuk dokumentasi kode</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-2-8" aria-label="Meta tag" />
+          <div class="item-content">
+            <label for="item-2-8">Meta tag</label>
+            <span class="item-description"
+              >Meta charset, viewport, description, keywords untuk SEO dan
+              responsif</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-2-9"
+            aria-label="Hubungkan CSS eksternal"
+          />
+          <div class="item-content">
+            <label for="item-2-9">Hubungkan CSS eksternal</label>
+            <span class="item-description"
+              >Link file CSS dengan tag &lt;link rel="stylesheet"
+              href="style.css"&gt;</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-2-10"
+            aria-label="Hubungkan JavaScript eksternal"
+          />
+          <div class="item-content">
+            <label for="item-2-10">Hubungkan JavaScript eksternal</label>
+            <span class="item-description"
+              >Link JS dengan &lt;script src="script.js"&gt; dan pahami
+              defer/async</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="section" data-level="3">
+        <h2>Level 3 – HTML Lanjut</h2>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-3-1"
+            aria-label="Aksesibilitas (ARIA, alt)"
+          />
+          <div class="item-content">
+            <label for="item-3-1">Aksesibilitas (ARIA, alt)</label>
+            <span class="item-description"
+              >ARIA labels, roles, alt text untuk screen readers dan
+              aksesibilitas web</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-2" aria-label="Struktur heading" />
+          <div class="item-content">
+            <label for="item-3-2">Struktur heading</label>
+            <span class="item-description"
+              >Hirarki heading yang benar (h1-h6) untuk SEO dan
+              aksesibilitas</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-3" aria-label="SEO dasar" />
+          <div class="item-content">
+            <label for="item-3-3">SEO dasar</label>
+            <span class="item-description"
+              >Meta tags, title, description, Open Graph untuk optimasi mesin
+              pencari</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-4" aria-label="Gunakan canvas" />
+          <div class="item-content">
+            <label for="item-3-4">Gunakan &lt;canvas&gt;</label>
+            <span class="item-description"
+              >Menggambar grafis 2D/3D dengan JavaScript Canvas API</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-5" aria-label="Gunakan svg" />
+          <div class="item-content">
+            <label for="item-3-5">Gunakan &lt;svg&gt;</label>
+            <span class="item-description"
+              >Scalable Vector Graphics untuk icon dan ilustrasi yang
+              scalable</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-6" aria-label="Gunakan iframe" />
+          <div class="item-content">
+            <label for="item-3-6">Gunakan &lt;iframe&gt;</label>
+            <span class="item-description"
+              >Embed konten eksternal seperti YouTube, Google Maps dalam
+              halaman</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-3-7"
+            aria-label="Web component dasar"
+          />
+          <div class="item-content">
+            <label for="item-3-7">Web component dasar</label>
+            <span class="item-description"
+              >Custom elements, shadow DOM, templates untuk komponen
+              reusable</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-8" aria-label="Integrasi CSS" />
+          <div class="item-content">
+            <label for="item-3-8">Integrasi CSS</label>
+            <span class="item-description"
+              >Inline, internal, dan external CSS - best practices styling</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-3-9" aria-label="Pahami DOM" />
+          <div class="item-content">
+            <label for="item-3-9">Pahami DOM</label>
+            <span class="item-description"
+              >Document Object Model - struktur tree HTML yang bisa dimanipulasi
+              JavaScript</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input
+            type="checkbox"
+            id="item-3-10"
+            aria-label="Validasi dengan W3C"
+          />
+          <div class="item-content">
+            <label for="item-3-10">Validasi dengan W3C</label>
+            <span class="item-description"
+              >Cek kode HTML dengan W3C Validator untuk standar web yang
+              benar</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="section" data-level="4">
+        <h2>Level 4 – HTML5 API</h2>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-4-1" aria-label="Drag & Drop API" />
+          <div class="item-content">
+            <label for="item-4-1">Drag & Drop API</label>
+            <span class="item-description"
+              >Implementasi fitur drag and drop untuk interaksi user yang lebih
+              baik</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-4-2" aria-label="Geolocation API" />
+          <div class="item-content">
+            <label for="item-4-2">Geolocation API</label>
+            <span class="item-description"
+              >Akses lokasi geografis user dengan izin untuk aplikasi berbasis
+              lokasi</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-4-3" aria-label="Web Storage API" />
+          <div class="item-content">
+            <label for="item-4-3">Web Storage API</label>
+            <span class="item-description"
+              >LocalStorage dan SessionStorage untuk menyimpan data di
+              browser</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-4-4" aria-label="Web Workers" />
+          <div class="item-content">
+            <label for="item-4-4">Web Workers</label>
+            <span class="item-description"
+              >Background threads untuk menjalankan script tanpa blocking
+              UI</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item-4-5" aria-label="Atribut modern" />
+          <div class="item-content">
+            <label for="item-4-5"
+              >Atribut modern (lazy loading, contenteditable)</label
+            >
+            <span class="item-description"
+              >Loading="lazy" untuk gambar, contenteditable untuk edit
+              inline</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="section" data-level="projects">
+        <h2>Project<span class="badge">Praktik</span></h2>
+        <div class="checklist-item project">
+          <input
+            type="checkbox"
+            id="project-1"
+            aria-label="Halaman profil sederhana"
+          />
+          <div class="item-content">
+            <label for="project-1">Halaman profil sederhana</label>
+            <span class="item-description"
+              >Buat halaman profil pribadi dengan foto, bio, dan kontak
+              menggunakan HTML dasar</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item project">
+          <input
+            type="checkbox"
+            id="project-2"
+            aria-label="Form dengan validasi"
+          />
+          <div class="item-content">
+            <label for="project-2">Form dengan validasi</label>
+            <span class="item-description"
+              >Form kontak atau registrasi dengan validasi HTML5 dan berbagai
+              input type</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item project">
+          <input
+            type="checkbox"
+            id="project-3"
+            aria-label="Portfolio lengkap"
+          />
+          <div class="item-content">
+            <label for="project-3">Portfolio lengkap</label>
+            <span class="item-description"
+              >Website portfolio multi-halaman dengan semantic HTML5,
+              multimedia, dan navigasi</span
+            >
+          </div>
+        </div>
+        <div class="checklist-item project">
+          <input
+            type="checkbox"
+            id="project-4"
+            aria-label="Dashboard interaktif"
+          />
+          <div class="item-content">
+            <label for="project-4">Dashboard interaktif</label>
+            <span class="item-description"
+              >Dashboard dengan HTML5 API, local storage, dan komponen
+              interaktif</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>Progress Anda disimpan otomatis di browser</p>
+        <p>&copy; 2025 Adityasputra</p>
+      </footer>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
